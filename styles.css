@@ -1920,3 +1920,6 @@ footer { padding: 54px 0 28px; background: #0d0f0b; }
 .affiliate-link-card .affiliate-banner { padding: 4px !important; }
 .affiliate-link-card .affiliate-banner img { width: 100% !important; max-height: 225px !important; object-fit: contain !important; }
 @media(max-width:700px){.proof-logo-item img{height:85px !important;max-height:85px !important;}}
+
+/* Navigation accommodates the additional Greyhive page. */
+@media (min-width:901px){.nav-links{gap:clamp(8px,1.15vw,18px)}.nav-links a{font-size:clamp(.72rem,.95vw,.88rem)}}
