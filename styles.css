@@ -1923,3 +1923,24 @@ footer { padding: 54px 0 28px; background: #0d0f0b; }
 
 /* Navigation accommodates the additional Greyhive page. */
 @media (min-width:901px){.nav-links{gap:clamp(8px,1.15vw,18px)}.nav-links a{font-size:clamp(.72rem,.95vw,.88rem)}}
+
+/* Greyhive page only */
+.gh-home-link{display:block;width:fit-content;margin:8px 0 14px;color:#e0c789;font-size:.88rem;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.gh-page .gh-hero{padding:115px 0 48px;background:linear-gradient(120deg,#20271b,#10120f)}
+.gh-page .gh-hero-grid,.gh-page .gh-split{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.gh-page h1{font-size:clamp(2.8rem,6vw,5rem);line-height:1.05;margin:10px 0 18px}
+.gh-page h2{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.2;margin:8px 0 16px}
+.gh-page h3{font-size:1.45rem;margin:8px 0 12px}
+.gh-page p:not(.eyebrow){color:#cfcec4;line-height:1.7;max-width:70ch}
+.gh-page .gh-lead{font-size:1.12rem;margin-bottom:24px}
+.gh-page .gh-brand{display:grid;justify-items:center;gap:18px;padding:32px;border:1px solid #454739;border-radius:16px;background:#12150f}
+.gh-page .gh-brand img{width:min(280px,90%);height:auto}.gh-page .gh-brand span{color:#c9b070;font-weight:700;letter-spacing:.08em}
+.gh-page .gh-section{padding:48px 0;border-top:1px solid #36392e}
+.gh-page .gh-panel{padding:26px;border:1px solid #454739;border-radius:14px;background:#1b2017;height:100%}
+.gh-page .gh-steps{display:grid;gap:8px;margin-top:20px}.gh-page .gh-steps span{padding:10px 0;border-top:1px solid #454739;color:#e0c789;font-weight:600}
+.gh-page .gh-benefits{align-items:stretch;margin-top:24px}.gh-page .gh-note{font-size:.82rem;margin-top:24px}
+.gh-page .gh-text-link{display:inline-block;color:#e0c789;font-weight:700;margin-top:16px;text-decoration:underline;text-underline-offset:4px}
+.gh-page .gh-video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+.gh-page .gh-video-card{overflow:hidden;border:1px solid #454739;border-radius:12px;background:#171b14}.gh-page .gh-video-card iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}.gh-page .gh-video-card a{display:block;padding:14px;color:#eee8d7;font-weight:700;overflow-wrap:anywhere}
+@media(max-width:850px){.gh-page .gh-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gh-page .gh-hero-grid,.gh-page .gh-split{grid-template-columns:1fr}.gh-page .gh-brand{padding:20px}.gh-page .gh-hero{padding:90px 0 36px}}
+@media(max-width:540px){.gh-page .gh-video-grid{grid-template-columns:1fr}.gh-page .gh-section{padding:32px 0}.gh-page .gh-panel{padding:20px}}
